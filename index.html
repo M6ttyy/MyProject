@@ -1,23 +1,43 @@
 <!DOCTYPE html>
 <html>
 <head>
+    <meta charset="UTF-8">
     <title>My Favourite Movies</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<nav>
+<nav class="navbar">
+    <div class="nav-left">
+    <h2 class="logo">🎬 My top 10 curated film picks</h2>
+    </div>
+
+    <div class="nav-right">
     <a href="index.html">Home</a>
-    <a href="browse.php">Browse Movies</a>
+    <a href="browse.php">Browse</a>
+    </div>
 </nav>
 
-<div class="container">
+<header class="hero">
+    <div class="hero-content">
     <h1>My Favourite Movies</h1>
     <p>
-        Welcome! This website is a showcase of my personal 10 favourite 
-        movies, including information about each movie. 
+        Welcome! In this website you can explore my top 10 movies to 
+        recommend for someone that wants to get into film. This website 
+        includes information about the films, such as directors, runtimes, 
+        genres, and the average rating for each movie.
     </p>
+    <a href="browse.php" class="btn">Browse Movies</a>
 </div>
+</header>
 
 </body>
+
+<script>
+    window.addEventListener("scroll", function() {
+    const nav = document.querySelector(".navbar");
+    nav.classList.toggle("scrolled", window.scrollY > 50);
+    });
+</script>
+
 </html>
